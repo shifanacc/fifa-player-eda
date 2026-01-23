@@ -31,7 +31,6 @@ The dataset was explored using different data analysis and visualization techniq
 - Manchester City has the highest number of players among clubs  
 - Most players prefer using their right foot  
 
-### Conclusion  
-Conclusion  
+### Conclusion    
 This project helped me understand how to explore and analyze data using Python. By working with the FIFA player dataset, I learned how to find patterns, create graphs, and get useful information from data. This project improved my confidence in using Pandas and Matplotlib for data analysis.
 
