@@ -1,7 +1,7 @@
 ## FIFA Player Exploratory Data Analysis
 
 ### Introduction  
-Football is one of the most popular sports in the world, and FIFA player datasets contain detailed information about professional football players. This project focuses on performing Exploratory Data Analysis on a FIFA players dataset to understand player distribution, salaries, physical attributes, and preferences. Exploratory Data Analysis helps in understanding the dataset before applying advanced data science techniques.
+This project focuses on Exploratory Data Analysis of a FIFA players dataset using Python. The purpose of this analysis is to understand player information such as nationality, salary, height, club, and preferred foot. Exploratory Data Analysis helps in studying the data, finding patterns, and gaining insights before applying advanced techniques. This project is done as a learning exercise in data analysis and visualization.
 
 ### Objectives  
 The main objectives of this project are:
