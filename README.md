@@ -33,5 +33,7 @@ The dataset was explored using different data analysis and visualization techniq
 
 ### Conclusion    
 This project helped me understand how to explore and analyze data using Python. By working with the FIFA player dataset, I learned how to find patterns, create graphs, and get useful information from data. This project improved my confidence in using Pandas and Matplotlib for data analysis.
-Video Explanation (Screen Recording with Voice Over):
+
+### Video Explanation
+A detailed explanation video is provided below. Please refer to it to understand the project workflow and results.
 https://drive.google.com/file/d/1S4QhZwoHBRZ_kb7_rzvbjmMeXHSNYeAf/view?usp=sharing
